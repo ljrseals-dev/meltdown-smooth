@@ -1,0 +1,42 @@
+{
+  "brutal": {
+    "HF>8k RMS (dBFS)": -71.1,
+    "worst block-edge step": 0.055,
+    "worst sample step (anywhere)": 0.13,
+    "samples pinned at ceiling": 1016,
+    "peak": 0.98,
+    "RMS (dBFS)": -10.12
+  },
+  "smooth": {
+    "HF>8k RMS (dBFS)": -56.9,
+    "worst block-edge step": 0.644,
+    "worst sample step (anywhere)": 0.644,
+    "samples pinned at ceiling": 0,
+    "peak": 0.91,
+    "RMS (dBFS)": -10.22
+  },
+  "repaired": {
+    "HF>8k RMS (dBFS)": -61.3,
+    "worst block-edge step": 0.055,
+    "worst sample step (anywhere)": 0.13,
+    "samples pinned at ceiling": 0,
+    "peak": 0.979,
+    "RMS (dBFS)": -10.19
+  },
+  "butterworth": {
+    "HF>8k RMS (dBFS)": -87.4,
+    "worst block-edge step": 0.055,
+    "worst sample step (anywhere)": 0.09,
+    "samples pinned at ceiling": 0,
+    "peak": 0.978,
+    "RMS (dBFS)": -10.18
+  },
+  "butterworth_repaired": {
+    "HF>8k RMS (dBFS)": -87.4,
+    "worst block-edge step": 0.055,
+    "worst sample step (anywhere)": 0.09,
+    "samples pinned at ceiling": 0,
+    "peak": 0.978,
+    "RMS (dBFS)": -10.18
+  }
+}
